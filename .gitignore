@@ -1,0 +1,72 @@
+# Python
+__pycache__/
+*.so
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+food_classifier_env/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IDE
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Large data directories
+food-101/
+train/
+test/
+train_mini/
+test_mini/
+
+# Model files (very large)
+*.keras
+
+# Log files
+*.log
+history_*.log
+
+# Data files
+*.csv
+*.json
+*.npy
+*.npz
+
+# Images and media
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.mp4
+*.avi
+
+# Archives
+*.zip
+*.tar
+*.gz
+*.rar
+
+# Node.js (frontend)
+node_modules/
+npm-debug.log*
+
+# Build outputs
+build/
+dist/
+out/
+
+# Cache
+.cache/
+.parcel-cache/
+
+# Temporary files
+*.tmp
+*.temp
+*~
